@@ -1,0 +1,111 @@
+/* === FOOTER === */
+.site-footer {
+  background-color: #111; /* Nền đen */
+  color: #f5f5f5; /* Chữ trắng nhẹ */
+  font-family: 'Poppins', sans-serif;
+  padding: 40px 0 10px;
+  margin-top: 40px;
+}
+
+.site-footer h6 {
+  color: #fff;
+  font-size: 14px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+/* Liên kết */
+.footer-links {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+/* Icon mũi tên trước mỗi link */
+.footer-links i {
+  color: #ffcc00;
+}
+
+/* Icon mạng xã hội */
+.social-icons {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 15px;
+}
+
+.social-icon {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 18px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Facebook xanh lam */
+.social-icon.facebook {
+  background-color: #1877f2;
+  color: #fff;
+}
+
+/* Instagram gradient hồng-cam-tím-xanh */
+.social-icon.instagram {
+  background: radial-gradient(circle at 30% 107%, 
+    #fdf497 0%, #fdf497 5%, #fd5949 45%, 
+    #d6249f 60%, #285AEB 90%);
+  color: #fff;
+}
+
+/* TikTok nền đen, logo xanh & hồng */
+.social-icon.tiktok {
+  background-color: #000;
+  color: #25F4EE; /* Xanh neon TikTok */
+  text-shadow: 1px 1px 0 #FE2C55; /* Viền hồng TikTok */
+}
+
+/* Đường gạch ngang */
+.site-footer hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin-top: 30px;
+}
+
+/* Dòng bản quyền */
+.site-footer .copyright {
+  text-align: center;
+  font-size: 13px;
+  color: #bbb;
+  margin-top: 15px;
+}
+
+.site-footer .copyright span {
+  color: #ffcc00;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .site-footer {
+    text-align: center;
+  }
+  .social-icon {
+    margin-bottom: 10px;
+  }
+}
